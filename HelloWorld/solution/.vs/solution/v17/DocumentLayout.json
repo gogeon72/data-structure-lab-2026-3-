@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\data-structure-lab-2025\\HelloWorld\\solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D5274F-AC00-46C7-1F8D-E88E81087A52}|\uC0C8 \uD3F4\uB3541{C8D5274F-AC00-46C7-1F8D-E88E81087A52}|C:\\Users\\user\\Documents\\data-structure-lab-2025\\HelloWorld\\solution\\TextFile1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C8D5274F-AC00-46C7-1F8D-E88E81087A52}|\uC0C8 \uD3F4\uB3541{C8D5274F-AC00-46C7-1F8D-E88E81087A52}|solutionrelative:TextFile1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TextFile1.txt",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\data-structure-lab-2025\\HelloWorld\\solution\\TextFile1.txt",
+              "RelativeDocumentMoniker": "TextFile1.txt",
+              "ToolTip": "C:\\Users\\user\\Documents\\data-structure-lab-2025\\HelloWorld\\solution\\TextFile1.txt",
+              "RelativeToolTip": "TextFile1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-06T00:32:23.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

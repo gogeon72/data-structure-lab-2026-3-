@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AdjMatGraph/AdjMatGraph.vcxproj" Id="31598615-dd58-410c-a25b-fc29c0798669" />
+  <Project Path="Lec10_Graph/Lec10_Graph.vcxproj" Id="3ee9ea80-18fb-452e-b65d-d6c26b125c4d" />
+  <Project Path="Location2Dver.2/Location2Dver.2.vcxproj" Id="9e51c9ec-6f01-4df9-a86f-1e6efbedcd62" />
+  <Project Path="Maze/Maze.vcxproj" Id="1a38bc04-0b0e-4df6-9db7-d5b626b0baca" />
+  <Project Path="Node_Graph/Node_Graph.vcxproj" Id="f19bab2b-c178-4f29-941f-d91536630fc8" />
+</Solution>

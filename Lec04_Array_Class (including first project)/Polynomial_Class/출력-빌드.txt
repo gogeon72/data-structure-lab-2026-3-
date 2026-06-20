@@ -1,0 +1,5 @@
+﻿오후 9:19에 빌드를 시작함...
+1>------ 빌드 시작: 프로젝트: Polynomial_Class, 구성: Debug x64 ------
+1>  Polynomial_Class.vcxproj -> C:\Users\rhrjs\OneDrive\문서\data-structure-lab-3\data-structure-lab-2026-3\Lec04_Array_Class\x64\Debug\Polynomial_Class.exe
+========== 빌드: 1개 성공, 0개 실패, 0개 최신 상태, 0개 건너뜀 ==========
+========== 빌드이(가) 오후 9:19에 완료되었으며, 00.346 초이(가) 걸림 ==========
